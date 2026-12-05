@@ -1,0 +1,8 @@
+{
+  "name": "InstaAudit Planner",
+  "description": "Audit Instagram Business and Creator accounts with deterministic metrics, screenshot extraction, and structured AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
